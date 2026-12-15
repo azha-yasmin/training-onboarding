@@ -31,3 +31,4 @@ def check_input(text: str) -> tuple[bool, str]:
             return (False, f"Input contains blocked prompt-injection phrase: '{phrase}'.")
 
     return (True, "ok")
+
